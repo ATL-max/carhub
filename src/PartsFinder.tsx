@@ -156,12 +156,14 @@ export function PartsFinder() {
             <Wordmark className="hero-logo text-orange" />
             <span>Вставь родное</span>
           </h1>
-          <p>Твоя малышка больше не будет стонать на кочках. Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Достанем по всей России.</p>
+          <p>Твоя малышка больше не будет стонать на кочках. Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Доставим по всей России.</p>
           <div className="hero-actions flex items-center">
             <button className="button primary" form="parts-search" aria-haspopup="dialog" onClick={(event) => openSearch(event, '')}>
               <Search size={21} aria-hidden /> Всех посмотреть
             </button>
             <a className="button secondary" href="#buyout"><CarFront size={22} aria-hidden />Отдать тачку</a>
+            <a className="button secondary" href="https://t.me/car_hub54" target="_blank" rel="noopener noreferrer">Взять премиум</a>
+            <a className="button secondary" href="#reviews">Расскажи, как это</a>
           </div>
         </div>
       </section>
