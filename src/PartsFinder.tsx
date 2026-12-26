@@ -65,7 +65,7 @@ function SearchDialog({ initial, close }: { initial: Filter; close: () => void }
   const makeUrl = `${catalog}/${make}/`;
 
   return (
-    <Modal title="Поиск запчастей" onDismiss={close}>
+    <Modal title="Что вас заводит?" onDismiss={close}>
       <div className="field search-field">
         <Search aria-hidden size={21} />
         <input
@@ -125,7 +125,7 @@ function SearchDialog({ initial, close }: { initial: Filter; close: () => void }
           </a>
         )) : (
           <div role="status" className="flex h-full flex-col items-center justify-center gap-4 text-center">
-            <p>Нет совпадений. Уточните наличие по телефону:</p>
+            <p>Тут пусто. Но мы показываем не всё, звоните:</p>
             <a className="inline-flex items-center gap-2 font-bold" href={dial}><Phone size={18} />{phone}</a>
             <button className="text-orange text-sm" onClick={() => { setQuery(''); setFilter(''); setMake('vse-marki'); }}>
               Сбросить фильтры
@@ -154,22 +154,22 @@ export function PartsFinder() {
         <div className="wrap hero-content">
           <h1 id="title">
             <Wordmark className="hero-logo text-orange" />
-            <span>Авторазбор в Новосибирске</span>
+            <span>Вставь родное</span>
           </h1>
-          <p>Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Отправляем по всей России.</p>
+          <p>Хватит мучиться с китайской игрушкой. Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Достанем по всей России.</p>
           <div className="hero-actions flex items-center">
             <button className="button primary" form="parts-search" aria-haspopup="dialog" onClick={(event) => openSearch(event, '')}>
-              <Search size={21} aria-hidden /> Найти запчасть
+              <Search size={21} aria-hidden /> Хочу поглубже
             </button>
-            <a className="button secondary" href="#buyout"><CarFront size={22} aria-hidden />Продать авто</a>
+            <a className="button secondary" href="#buyout"><CarFront size={22} aria-hidden />Отдать тачку</a>
           </div>
         </div>
       </section>
       <section className="catalog wrap" id="parts" aria-labelledby="catalog-title">
         <div className="catalog-heading flex items-center justify-between gap-2">
-          <h2 className="title" id="catalog-title">Каталог запчастей</h2>
+          <h2 className="title" id="catalog-title">Трогай, не стесняйся</h2>
           <a className="text-link" href={`${catalog}/vse-marki/`} target="_blank" rel="noopener noreferrer">
-            Весь каталог <ArrowUpRight size={20} aria-hidden />
+            Показать всё <ArrowUpRight size={20} aria-hidden />
           </a>
         </div>
         <form id="parts-search" action={`${catalog}/vse-marki/`} className="parts-grid grid grid-cols-2 lg:grid-cols-4">
