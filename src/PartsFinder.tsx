@@ -156,10 +156,10 @@ export function PartsFinder() {
             <Wordmark className="hero-logo text-orange" />
             <span>Вставь родное</span>
           </h1>
-          <p>Хватит мучиться с китайской игрушкой. Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Достанем по всей России.</p>
+          <p>Твоя малышка больше не будет стонать на кочках. Выкупаем авто и продаём <span className="whitespace-nowrap">б/у</span> запчасти с&nbsp;гарантией. Достанем по всей России.</p>
           <div className="hero-actions flex items-center">
             <button className="button primary" form="parts-search" aria-haspopup="dialog" onClick={(event) => openSearch(event, '')}>
-              <Search size={21} aria-hidden /> Хочу поглубже
+              <Search size={21} aria-hidden /> Всех посмотреть
             </button>
             <a className="button secondary" href="#buyout"><CarFront size={22} aria-hidden />Отдать тачку</a>
           </div>
@@ -167,7 +167,7 @@ export function PartsFinder() {
       </section>
       <section className="catalog wrap" id="parts" aria-labelledby="catalog-title">
         <div className="catalog-heading flex items-center justify-between gap-2">
-          <h2 className="title" id="catalog-title">Трогай, не стесняйся</h2>
+          <h2 className="title" id="catalog-title">Хочешь посмотреть, что у неё внутри?</h2>
           <a className="text-link" href={`${catalog}/vse-marki/`} target="_blank" rel="noopener noreferrer">
             Показать всё <ArrowUpRight size={20} aria-hidden />
           </a>

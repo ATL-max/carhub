@@ -1,6 +1,6 @@
 export const phone = '+7 (913) 797-78-88';
 export const dial = 'tel:+79137977888';
-export const address = 'Новосибирск, ул.\u00a0Игарская, 64\u00a0к3';
+export const address = 'Новосибирск, ул.\u00a0Игарская, 64\u00a0к3, бокс 1113А';
 export const mapUrl = 'https://2gis.ru/novosibirsk/firm/70000001076310143';
 export const catalog = 'https://carhub54.ru';
 

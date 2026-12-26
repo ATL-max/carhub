@@ -388,8 +388,8 @@
 .hero-content h1::before{content:"РАЗБОР 18+ · НОВОСИБИРСК"}
 .catalog-heading{flex-wrap:wrap}
 .catalog-heading::after,.buyout-text::after,#guarantee-title::after,.contacts address::after{display:block;width:auto;height:auto;margin-top:24px;padding-left:16px;border-left:5px solid #ff9400;border-radius:0;background:none;color:#fff;font:italic 700 clamp(16px,1.5vw,21px)/1.35 var(--font-sans);letter-spacing:-.01em;text-transform:none}
-.catalog-heading::after{content:"«Голые, смазанные и готовые. Выбирай, какую сегодня будешь вставлять»";flex-basis:100%;margin-top:4px}
-.buyout-text::after{content:"«Она много сосёт, а возит мало? Давай её сюда, на наш кожаный диван»";margin-top:40px}
+.catalog-heading::after{content:"«У нас всегда встанет: любая деталь на своё штатное место»";flex-basis:100%;margin-top:4px}
+.buyout-text::after{content:"«Ты её не тянешь, брат. Давай её сюда, мы покажем, как надо»";margin-top:40px}
 #guarantee-title::after{content:"«7 дней на двигатель. Успеешь и вставить, и погонять, и понять, твоё ли это»"}
-.contacts address::after{content:"«Здесь раздевают только автомобили»";margin-top:4px;font-size:16px}
+.contacts address::after{content:"«Разбор, после которого нужно закурить»";margin-top:4px;font-size:16px}
 @media(min-width:761px) and (max-width:1023px){.contacts address::after{grid-column:1/-1}}
