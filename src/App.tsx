@@ -83,6 +83,12 @@ function Header() {
         </div>
       </div>
       {isOpen && <div className="menu-backdrop" aria-hidden onClick={() => setOpen(false)} />}
+      <nav className="wrap quick" aria-label="Быстрый переход">
+        <a href="#parts" onClick={() => setOpen(false)}>Запчасти<small>Доставим по всей России</small></a>
+        <a href="#buyout" onClick={() => setOpen(false)}>Выкуп авто</a>
+        <a href="#discount" onClick={() => setOpen(false)}>Получить скидку</a>
+        <a href="#reviews" onClick={() => setOpen(false)}>Отзыв</a>
+      </nav>
     </header>
   );
 }

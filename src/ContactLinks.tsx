@@ -98,7 +98,7 @@ export function Contacts() {
             <div className="flex"><Clock3 size={20} /><span>Ежедневно с 10:00 до 19:00<br /><small>Перед приездом позвоните</small></span></div>
           </address>
         </div>
-        <div>
+        <div id="discount">
           <h2>Только для своих</h2>
           <p>Платить полную цену тоже можно, если нравится пожёстче. Своим даём персональные скидки на запчасти.</p>
           <ContactLink id="telegram" />

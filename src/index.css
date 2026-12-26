@@ -393,3 +393,15 @@
 #guarantee-title::after{content:"«7 дней на двигатель. Успеешь и вставить, и погонять, и понять, твоё ли это»"}
 .contacts address::after{content:"«Разбор, после которого нужно закурить»";margin-top:4px;font-size:16px}
 @media(min-width:761px) and (max-width:1023px){.contacts address::after{grid-column:1/-1}}
+.site-header{height:auto}
+.site-header>.wrap{height:var(--header-height)}
+.quick{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:8px;padding:0 0 10px}
+.site-header .quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;padding:4px 6px;border:1px solid #ff9400;border-radius:8px;text-align:center;text-transform:uppercase;font-weight:800;font-size:14px;line-height:1.15;color:#fff}
+.site-header .quick a:first-child{background:#ff9400;color:#090909}
+.site-header .quick a:hover{background:#ff9400;color:#090909}
+.quick small{margin-top:2px;text-transform:none;font-weight:600;font-size:11px}
+:root{scroll-padding-top:calc(var(--header-height) + 60px)}
+#buyout-title{font-size:clamp(23px,2.4vw,36px);line-height:1.18}
+@media(max-width:1023px){.site-header.is-open .navigation{max-height:calc(100dvh - var(--header-height) - 60px)}}
+@media(max-width:760px){.quick{gap:6px}.site-header .quick a{font-size:11px;padding:4px 3px}.quick small{font-size:9px}}
+@media(max-width:420px){.hero-actions{gap:8px}.hero-actions .button{font-size:12px;padding:0 6px;gap:5px;letter-spacing:0}.hero-actions .button svg{width:16px}}

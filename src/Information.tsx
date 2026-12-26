@@ -21,7 +21,7 @@ export function Buyout() {
       <Photo name="buyback" loading="lazy" />
       <div className="wrap relative">
         <div className="buyout-text">
-          <h2 className="title" id="buyout-title">Скинуть по-пырому</h2>
+          <h2 className="title" id="buyout-title">Твоя бывшая больше не заводит? Оставь её нам и присмотри себе новую.</h2>
           <p>Раздеваем немцев и японцев до голого кузова. Скиньте интимные подробности: марку, модель, год выпуска и пробег. Где помята, где стучит и откуда течёт, не стесняйтесь: у нас и не такие кончали карьеру.</p>
           <div className="flex items-center gap-3">
             <a className="button primary" href={dial}><Phone size={19} aria-hidden />{phone}</a>
